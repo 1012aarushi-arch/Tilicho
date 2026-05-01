@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fef9f0;
+    color: #2c3e2f;
+    line-height: 1.6;
+}
+
+header {
+    background: #2c5e2e;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+}
+.logo p {
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover {
+    text-decoration: underline;
+    color: #ffd966;
+}
+
+.hero-hostel {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://placehold.co/1600x500?text=Tilicho+House+Hostel');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.hero-hostel h2 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+.hero-hostel .motto {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.about-hostel {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+.about-hostel h3 {
+    font-size: 2rem;
+    color: #2c5e2e;
+}
+.about-hostel p {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.highlights {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 2rem auto;
+}
+.highlight-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 20px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.message-section {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+.message-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+.message-card {
+    background: white;
+    border-radius: 20px;
+    padding: 1.5rem;
+    width: 260px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.message-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+.message-card h4 {
+    color: #2c5e2e;
+    margin-bottom: 0.3rem;
+}
+.message-card .role {
+    font-weight: bold;
+    color: #ffb347;
+    margin-bottom: 0.5rem;
+}
+.message-card p {
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.btn {
+    display: inline-block;
+    background: #2c5e2e;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #1e3a1f;
+}
+
+.stress-direct {
+    background: #2c5e2e;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin: 3rem auto;
+    border-radius: 30px;
+    max-width: 800px;
+}
+.stress-direct .btn-white {
+    background: white;
+    color: #2c5e2e;
+    padding: 0.7rem 1.5rem;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+}
+.modal-content {
+    background: white;
+    margin: 5% auto;
+    width: 80%;
+    max-width: 700px;
+    border-radius: 20px;
+    padding: 1rem;
+}
+.close, .close-suggestion {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.page-header {
+    background: #2c5e2e;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+.page-header h1 {
+    font-size: 2.5rem;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.gallery-item {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.gallery-item p {
+    padding: 0.8rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.academics-page {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2rem;
+}
+.real-stories {
+    background: #fff3e0;
+    padding: 1.5rem;
+    border-radius: 20px;
+    margin: 2rem 0;
+}
+.story-card {
+    display: flex;
+    gap: 1rem;
+    background: white;
+    margin: 1rem 0;
+    padding: 1rem;
+    border-radius: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.story-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.stress-form-section {
+    margin: 3rem 0;
+    background: #eaf7ea;
+    padding: 1.5rem;
+    border-radius: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #1e3a1f;
+    color: white;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav a {
+        margin: 0 0.8rem;
+    }
+    .hero-hostel h2 {
+        font-size: 2rem;
+    }
+    .hero-hostel .motto {
+        font-size: 1.2rem;
+    }
+    .message-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+img {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+a {
+    text-decoration: none;
+}

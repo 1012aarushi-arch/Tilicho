@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tilicho House - Activities</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .activity-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        .activity-card-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            transition: transform 0.3s;
+        }
+        .activity-card-link:hover {
+            transform: translateY(-8px);
+        }
+        .activity-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .activity-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .activity-card h3 {
+            padding: 1rem;
+            color: #2c5e2e;
+        }
+        .activity-card p {
+            padding: 0 1rem 1rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>🏔️ Tilicho House</h1><p>Strength & Honour</p></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="academics.html">Academics</a>
+            <a href="activities.html">Activities</a>
+            <a href="publications.html">Publications</a>
+            <a href="sports.html">Sports</a>
+                </nav>
+    </header>
+
+    <div class="page-header">
+        <h1>🎉 Activities at Tilicho House</h1>
+        <p>Click on any activity to see photos and memories</p>
+    </div>
+
+    <div class="activity-cards-grid">
+        <a href="house-party.html" class="activity-card-link">
+            <div class="activity-card">
+                <img src="https://placehold.co/400x200?text=House+Party" alt="House Party">
+                <h3>🎊 House Party</h3>
+                <p>Celebrations, games, and togetherness</p>
+            </div>
+        </a>
+        <a href="farewell.html" class="activity-card-link">
+            <div class="activity-card">
+                <img src="https://placehold.co/400x200?text=Farewell" alt="Farewell">
+                <h3>🎓 Farewell</h3>
+                <p>Bidding goodbye to our seniors</p>
+            </div>
+        </a>
+        <a href="art-fest.html" class="activity-card-link">
+            <div class="activity-card">
+                <img src="https://placehold.co/400x200?text=Art+Fest" alt="Art Fest">
+                <h3>🎨 Art Fest</h3>
+                <p>Painting, craft, and creativity</p>
+            </div>
+        </a>
+    </div>
+
+    <!-- Optional: Add more activity cards in the future -->
+
+    <div style="text-align: center; margin: 2rem;">
+        <a href="index.html" class="btn">← Back to Home</a>
+    </div>
+
+    <footer>
+        <p>© 2026 1012 Aarushi & Tilicho House – Strength & Honour. All rights reserved.</p>
+    </footer>
+</body>
+</html>
